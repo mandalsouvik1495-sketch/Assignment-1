@@ -1,0 +1,45 @@
+body{
+    background: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.face{
+    width: 500px;
+    height: 500px;
+    background: yellow;
+    border-radius: 50%;
+    position: relative;
+}
+
+.eye{
+    width: 65px;
+    height: 65px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 115px;
+}
+
+.left-eye{
+    left: 110px;
+}
+
+.right-eye{
+    right: 110px;
+}
+
+.mouth{
+    width: 250px;
+    height: 90px;
+    background: brown;
+    position: absolute;
+    left: 125px;
+    top: 300px;
+
+
+    border-bottom-left-radius: 45px;
+    border-bottom-right-radius: 45px;
+}
