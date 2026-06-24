@@ -1,0 +1,20 @@
+*{
+    background-color: rgba(222, 192, 195, 0.701);
+}
+.underline{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    margin-left: 20px;
+}
+#name{
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 800;
+    margin-left: 20px;
+}
+.one{
+    margin: 0px;
+    margin-left: 20px;
+    padding: 5px;
+    
+}
